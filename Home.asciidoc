@@ -1,0 +1,29 @@
+Welcome to the Ultra-Robotics wiki!
+The name of our project is the 3rd hand. We made this robotic hand because there are some people in ours who do not have hands. So they cannot do their daily tasks easily. So, people who do not have hands can use this sophisticated robotic hand to do their job. It can also be used to conduct hazardous tests on an expedition. Also, there are many people with disabilities who can use this hand if they want after many problems in their work. Our hands are now controlled in two ways, one by the foot and the other by the remote. We are working with Artificial Intelligence to improve this project. We hope this project will help solve many problems in the world.
+
+It is a human control robotic arm, which can be controlled through a foot transmitter.
+
+Astronauts in space will be able to use this arm for dangerous purposes.
+
+It will be able to perform various chemicals in space in the hand.
+This can be seen directly with the camera in hand.
+
+Those human hands can be used by those people who place their hands in their own hands.
+
+It is common that in addition to their 2nd hand, this robotics can use the hand as a 3rd hand to attach them to the hips.
+
+It is possible to do all the work that is dangerous to human beings in Earth
+
+The hand is used to make
+
+Transmitters
+receivers.
+A battery level meter
+charger.
+solar panel
+Some wire and plaster yard body.
+Our project can be used for all types of aerospace research. For example, any kind of dangerous experiments can be conducted in space.
+
+This is an alternative hand, so anyone can use it as their hand if they want. Those who do not have hands can use it through the feet.
+
+this project is made by servo motor, receiver, transmitter, and cardboard.its run by solar power.
